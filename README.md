@@ -46,7 +46,10 @@
 - **Frontend Development Diploma** - Route (Feb 2026), React and Next.js
 - **Git & GitHub** - Almdrasa (Nov 2025)
 - **Flutter & Dart** - Tharwat Academy (Jul 2025)
-- **Udemy**: Object-Oriented Programming (Mar 2025), JavaScript 20 Projects (Dec 2024), HTML & CSS (Dec 2024), Mastering Programming (Sep 2024)
+- **Object-Oriented Programming** - Udemy (Mar 2025)
+- **JavaScript 20 Projects in 20 Days** - Udemy (Dec 2024)
+- **Learn HTML and CSS from Beginning to Advanced** - Udemy (Dec 2024)
+- **Mastering Programming: A Comprehensive Course in Arabic** - Udemy (Sep 2024)
 - **Programming Foundations Level 1** - ProgrammingAdvices (Jul 2024)
 
 
