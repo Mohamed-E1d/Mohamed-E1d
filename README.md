@@ -41,17 +41,11 @@
 ## 🎓 Training and certifications
 
 
-- **MEAN-Stack Web Development** - NTI & ITIDA (Aug 2026), 120 hours, 98% overall score
-- **AI Advanced** - MCIT Egypt, AI Empower initiative (Apr 2026)
+- **MEAN-Stack Web Development** - National Telecommunication Institute (NTI) (Jul 2026), 120 hours, 98% overall score
+- **AI Advanced** - MCIT Egypt (Apr 2026)
 - **Frontend Development Diploma** - Route (Feb 2026), React and Next.js
-- **Git & GitHub** - Almdrasa (Nov 2025)
-- **Flutter & Dart** - Tharwat Academy (Jul 2025)
-- **Object-Oriented Programming** - Udemy (Mar 2025)
-- **JavaScript 20 Projects in 20 Days** - Udemy (Dec 2024)
-- **Learn HTML and CSS from Beginning to Advanced** - Udemy (Dec 2024)
+- **Complete Flutter & Dart Development Course** - Tharwat Academy (Jul 2025)
 - **Mastering Programming: A Comprehensive Course in Arabic** - Udemy (Sep 2024)
-- **Programming Foundations Level 1** - ProgrammingAdvices (Jul 2024)
-
 
 ## 🤝 Let's connect
 
