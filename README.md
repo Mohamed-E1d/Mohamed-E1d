@@ -34,8 +34,19 @@
 
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,angular,react,nextjs,nodejs,express,mongodb,tailwind,bootstrap,sass,git,github,vscode" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,angular,react,nextjs,nodejs,express,nestjs,mongodb,postgres,prisma,tailwind,bootstrap,sass,git,github,vscode" alt="Tech stack" />
 </p>
+
+
+## 🚀 Featured projects
+
+- **IRON HOUSE — Gym Management System** · Next.js, Express, PostgreSQL, Prisma — members, subscriptions, QR attendance, personal training, classes, payments and daily reports. [Live site](https://gym-management-delta-tan.vercel.app) · [GitHub](https://github.com/Mohamed-E1d/gym-management)
+- **Saleh — Product Expiry Management** · Next.js, NestJS, MongoDB — Arabic RTL batch expiry tracking for shops and warehouses, FEFO sales, scheduled email alerts and loss-risk reports. [Live site](https://saleh-expiry.vercel.app) · [GitHub](https://github.com/Mohamed-E1d/saleh-expiry)
+- **Raptaa — Multi-Store Marketplace** · Next.js, TypeScript — graduation project front end, live demo on mock data. [Live site](https://rabta-frontend.vercel.app) · [GitHub](https://github.com/Mohamed-E1d/GraduationProject-Raptaa)
+- **Tammeni — Medical Booking Platform** · Angular, Node.js, Express, MongoDB. [Live site](https://tammeni-nu.vercel.app)
+- **FreshCart — E-Commerce Platform** · Next.js, TypeScript, Redux Toolkit. [Live site](https://fresh-cart-gilt-gamma.vercel.app) · [GitHub](https://github.com/Mohamed-E1d/FreshCart)
+
+Portfolio: [mohamed-e1d-portfolio.vercel.app](https://mohamed-e1d-portfolio.vercel.app)
 
 
 ## 🎓 Training and certifications
