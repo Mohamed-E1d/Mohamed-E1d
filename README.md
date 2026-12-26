@@ -18,38 +18,41 @@ business systems people use every day, in Arabic (RTL) and English.
 Members and subscriptions, QR and manual attendance, personal-training
 packages with booking rules, group classes, payments, receipts, refunds,
 trainer commissions, and daily-closing reports.
-`Next.js · TypeScript · Express · PostgreSQL · Prisma`
+`Next.js · TypeScript · Express · PostgreSQL · Prisma · Neon · Resend`
 
 **[Saleh — Product Expiry Management](https://saleh-expiry.vercel.app)** ·
 [Code](https://github.com/Mohamed-E1d/saleh-expiry)
 Expiry tracking for shops, supermarkets, and warehouses. Stock is managed by
 batch and expiry date, sales deduct nearest-expiry first (FEFO), and scheduled
 email alerts warn the merchant before products expire.
-`Next.js · TypeScript · NestJS · MongoDB`
+`Next.js · TypeScript · NestJS · MongoDB · Mongoose · Resend`
 
 **[Raptaa — Multi-Store Marketplace](https://rabta-frontend.vercel.app)** ·
 [Code](https://github.com/Mohamed-E1d/GraduationProject-Raptaa)
 Graduation project: a marketplace for small merchants in Beni Suef. I built
 the web frontend — customer shopping, merchant dashboard, cart, checkout, and
 order tracking — in Arabic and English.
-`Next.js · TypeScript · Tailwind CSS`
+`Next.js · TypeScript · Tailwind CSS · TanStack Query · Zustand · next-intl`
 
 **[Tammeni — Medical Booking](https://tammeni-nu.vercel.app)**
 Doctor search, appointment booking, and an admin dashboard with an Arabic RTL
 interface.
-`Angular · Node.js · Express · MongoDB`
+`Angular · Node.js · Express · MongoDB · JWT · RBAC · PWA`
 
 **[FreshCart — E-Commerce](https://fresh-cart-gilt-gamma.vercel.app)** ·
 [Code](https://github.com/Mohamed-E1d/FreshCart)
 Storefront with product browsing, categories, cart, wishlist, and checkout.
-`Next.js · TypeScript · Redux Toolkit · Tailwind CSS`
+`Next.js · TypeScript · Redux Toolkit · Tailwind CSS · React Hook Form · Zod · Axios`
 
 ## Stack
 
-- **Frontend:** TypeScript, JavaScript, Next.js, React, Angular, Tailwind CSS
-- **Backend:** Node.js, Express, NestJS, REST APIs
-- **Databases:** MongoDB, PostgreSQL, Prisma
-- **Tools:** Git, GitHub, Vercel, Postman
+- **Frontend:** TypeScript, JavaScript, Next.js, React, Angular, Tailwind CSS,
+  shadcn/ui, next-intl
+- **State & forms:** TanStack Query, Redux Toolkit, Zustand, React Hook Form, Zod
+- **Backend:** Node.js, Express, NestJS, REST APIs, JWT, RBAC, Resend
+- **Databases:** MongoDB (Atlas, Mongoose), PostgreSQL (Neon, Prisma)
+- **Testing & tools:** Vitest, Playwright, MSW, Supertest, Git, GitHub, Vercel,
+  Postman, Figma
 
 ## Background
 
