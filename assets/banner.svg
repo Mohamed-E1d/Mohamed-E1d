@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Mohamed Eid — Software Engineer and Full-Stack Web Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset=".55" stop-color="#0b1f33"/>
+      <stop offset="1" stop-color="#07332b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset=".55" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#a3e635"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="28" fill="url(#grid)"/>
+  <circle cx="1045" cy="42" r="190" fill="#0ea5e9" opacity=".13"/>
+  <circle cx="1130" cy="300" r="170" fill="#22c55e" opacity=".12"/>
+  <rect x="64" y="58" width="74" height="6" rx="3" fill="url(#accent)"/>
+  <text x="64" y="126" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="800" fill="#f8fafc" letter-spacing="-1.5">Mohamed Eid</text>
+  <text x="66" y="168" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#bae6fd">Software Engineer · Full-Stack Web Developer</text>
+  <text x="66" y="210" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" fill="#cbd5e1">I build complete web products — interface, API, database, and deployment.</text>
+  <text x="66" y="240" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" fill="#cbd5e1">Business systems in Arabic (RTL) and English, from idea to live product.</text>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    <rect x="64" y="266" width="112" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="120" y="288" text-anchor="middle" fill="#e2e8f0">Next.js</text>
+    <rect x="188" y="266" width="112" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="244" y="288" text-anchor="middle" fill="#e2e8f0">TypeScript</text>
+    <rect x="312" y="266" width="112" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="368" y="288" text-anchor="middle" fill="#e2e8f0">NestJS</text>
+    <rect x="436" y="266" width="112" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="492" y="288" text-anchor="middle" fill="#e2e8f0">MongoDB</text>
+    <rect x="560" y="266" width="128" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="624" y="288" text-anchor="middle" fill="#e2e8f0">PostgreSQL</text>
+  </g>
+  <g transform="translate(888 72)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">
+    <rect width="248" height="176" rx="18" fill="#020617" fill-opacity=".58" stroke="#ffffff" stroke-opacity=".14"/>
+    <circle cx="24" cy="24" r="6" fill="#fb7185"/><circle cx="46" cy="24" r="6" fill="#facc15"/><circle cx="68" cy="24" r="6" fill="#4ade80"/>
+    <text x="24" y="66" fill="#7dd3fc">const developer = {</text>
+    <text x="42" y="94" fill="#e2e8f0">focus: "full-stack",</text>
+    <text x="42" y="122" fill="#e2e8f0">products: "live",</text>
+    <text x="42" y="150" fill="#e2e8f0">languages: ["AR", "EN"]</text>
+    <text x="24" y="170" fill="#7dd3fc">};</text>
+  </g>
+</svg>
