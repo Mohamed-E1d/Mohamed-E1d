@@ -1,74 +1,78 @@
-# Mohamed Eid
+<!-- Header: capsule-render -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=Mohamed%20Eid&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18" alt="Mohamed Eid" />
+</p>
 
-Software Engineer · Full-Stack Web Developer
 
-Beni Suef, Egypt · Computer Science, Nahda University (expected 2027)
+<h3 align="center">Software Engineer | Full-Stack Web Developer | NextJS , ReactJS , Angular , NodeJS , ExpressJS , MongoDB | Computer Science Student at Nahda University</h3>
 
-[Portfolio](https://mohamed-e1d-portfolio.vercel.app) ·
-[LinkedIn](https://www.linkedin.com/in/mohamed-e1d) ·
-[meid29013@gmail.com](mailto:meid29013@gmail.com)
 
-I build complete web applications — database, API, and interface — mostly
-business systems people use every day, in Arabic (RTL) and English.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=620&lines=Building+modern+web+apps+end+to+end;MEAN+Stack+%26+Next.js;Learning+by+shipping+real+projects" alt="Typing animation" />
+</p>
 
-## Selected work
 
-**[IRON HOUSE — Gym Management](https://gym-management-delta-tan.vercel.app)** ·
-[Code](https://github.com/Mohamed-E1d/gym-management)
-Members and subscriptions, QR and manual attendance, personal-training
-packages with booking rules, group classes, payments, receipts, refunds,
-trainer commissions, and daily-closing reports.
-`Next.js · TypeScript · Express · PostgreSQL · Prisma · Neon · Resend`
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-e1d"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:meid29013@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-**[Saleh — Product Expiry Management](https://saleh-expiry.vercel.app)** ·
-[Code](https://github.com/Mohamed-E1d/saleh-expiry)
-Expiry tracking for shops, supermarkets, and warehouses. Stock is managed by
-batch and expiry date, sales deduct nearest-expiry first (FEFO), and scheduled
-email alerts warn the merchant before products expire.
-`Next.js · TypeScript · NestJS · MongoDB · Mongoose · Resend`
 
-**[Raptaa — Multi-Store Marketplace](https://rabta-frontend.vercel.app)** ·
-[Code](https://github.com/Mohamed-E1d/GraduationProject-Raptaa)
-Graduation project: a marketplace for small merchants in Beni Suef. I built
-the web frontend — customer shopping, merchant dashboard, cart, checkout, and
-order tracking — in Arabic and English.
-`Next.js · TypeScript · Tailwind CSS · TanStack Query · Zustand · next-intl`
+---
 
-**[Tammeni — Medical Booking](https://tammeni-nu.vercel.app)**
-Doctor search, appointment booking, and an admin dashboard with an Arabic RTL
-interface.
-`Angular · Node.js · Express · MongoDB · JWT · RBAC · PWA`
 
-**[FreshCart — E-Commerce](https://fresh-cart-gilt-gamma.vercel.app)** ·
-[Code](https://github.com/Mohamed-E1d/FreshCart)
-Storefront with product browsing, categories, cart, wishlist, and checkout.
-`Next.js · TypeScript · Redux Toolkit · Tailwind CSS · React Hook Form · Zod · Axios`
+## 👨‍💻 About me
 
-## Stack
 
-- **Frontend:** TypeScript, JavaScript, Next.js, React, Angular, Tailwind CSS,
-  shadcn/ui, Material UI, next-intl, Flutter
-- **State & forms:** TanStack Query, Redux Toolkit, Zustand, React Hook Form,
-  Formik, Zod, Yup
+- 🎓 Computer Science student at Nahda University, Beni Suef, Egypt
+- 🚀 Full-stack developer: Angular, Node.js, Express and MongoDB on the back and front, React and Next.js on the front-end
+- 🏗️ I build complete web applications — database, API and interface — mostly business systems people use every day, in Arabic (RTL) and English
+- 🧪 Interested in full-stack development, software engineering and AI-powered applications
+- 🌱 Always learning, building real projects and sharpening problem solving
+
+
+## 🛠️ Tech stack
+
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,angular,react,nextjs,nodejs,express,nestjs,mongodb,postgres,prisma,tailwind,bootstrap,sass,git,github,vscode,python,figma" alt="Tech stack" />
+</p>
+
+
+- **Frontend:** TypeScript, JavaScript, Next.js, React, Angular, Tailwind CSS, shadcn/ui, Material UI, next-intl, Flutter
+- **State & forms:** TanStack Query, Redux Toolkit, Zustand, React Hook Form, Formik, Zod, Yup
 - **Backend:** Node.js, Express, NestJS, REST APIs, JWT, RBAC, Resend
 - **Databases:** MongoDB (Atlas, Mongoose), PostgreSQL (Neon, Prisma)
 - **Languages:** TypeScript, JavaScript, Python, C++, Dart
-- **Testing & tools:** Vitest, Playwright, MSW, Supertest, Git, GitHub, Vercel,
-  Postman, Figma
+- **Testing & tools:** Vitest, Playwright, MSW, Supertest, Git, GitHub, Vercel, Postman, Figma
 
-## Background
 
-- MEAN-Stack Web Developer Intern, National Telecommunication Institute (NTI) —
-  120-hour training, completed with 98%
-- Front-End Developer Trainee, Route (React / Next.js track)
-- Logistics Team Member, IEEE Nahda Student Branch
+## 🚀 Featured projects
 
-Certifications: MEAN-Stack Web Development (NTI) · AI Advanced (MCIT Egypt) ·
-Frontend Development Diploma (Route) · Flutter & Dart (Tharwat Academy) ·
-Mastering Programming (Udemy)
+- **IRON HOUSE — Gym Management System** · Next.js, TypeScript, Express, PostgreSQL, Prisma, Neon, Resend — members, subscriptions, QR attendance, personal training, classes, payments, refunds, trainer commissions and daily reports. [Live site](https://gym-management-delta-tan.vercel.app) · [GitHub](https://github.com/Mohamed-E1d/gym-management)
+- **Saleh — Product Expiry Management** · Next.js, TypeScript, NestJS, MongoDB, Mongoose, Resend — Arabic RTL batch expiry tracking for shops and warehouses, FEFO sales, scheduled email alerts and loss-risk reports. [Live site](https://saleh-expiry.vercel.app) · [GitHub](https://github.com/Mohamed-E1d/saleh-expiry)
+- **Raptaa — Multi-Store Marketplace** · Next.js, TypeScript, Tailwind CSS, TanStack Query, Zustand, next-intl — graduation project front end, live demo on mock data. [Live site](https://rabta-frontend.vercel.app) · [GitHub](https://github.com/Mohamed-E1d/GraduationProject-Raptaa)
+- **Tammeni — Medical Booking Platform** · Angular, Node.js, Express, MongoDB, JWT, RBAC, PWA. [Live site](https://tammeni-nu.vercel.app)
+- **FreshCart — E-Commerce Platform** · Next.js, TypeScript, Redux Toolkit, Tailwind CSS, React Hook Form, Zod, Axios. [Live site](https://fresh-cart-gilt-gamma.vercel.app) · [GitHub](https://github.com/Mohamed-E1d/FreshCart)
 
-## Contact
+Portfolio: [mohamed-e1d-portfolio.vercel.app](https://mohamed-e1d-portfolio.vercel.app)
 
-[Portfolio](https://mohamed-e1d-portfolio.vercel.app) ·
-[LinkedIn](https://www.linkedin.com/in/mohamed-e1d) ·
-[meid29013@gmail.com](mailto:meid29013@gmail.com)
+
+## 🎓 Training and certifications
+
+
+- **MEAN-Stack Web Development** - National Telecommunication Institute (NTI) (Jul 2026), 120 hours, 98% overall score
+- **AI Advanced** - MCIT Egypt (Apr 2026)
+- **Frontend Development Diploma** - Route (Feb 2026), React and Next.js
+- **Complete Flutter & Dart Development Course** - Tharwat Academy (Jul 2025)
+- **Mastering Programming: A Comprehensive Course in Arabic** - Udemy (Sep 2024)
+
+## 🤝 Let's connect
+
+
+Open to work. Reach me on [LinkedIn](https://www.linkedin.com/in/mohamed-e1d) or at [meid29013@gmail.com](mailto:meid29013@gmail.com).
+
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=100&section=footer" alt="" />
+</p>
