@@ -4,7 +4,7 @@
 </p>
 
 
-<h3 align="center">Software Engineer | Full-Stack Web Developer | NextJS , ReactJS , Angular , NodeJS , ExpressJS , MongoDB | Computer Science Student at Nahda University</h3>
+<h3 align="center">Software Engineer | Full-Stack Web Developer | NextJS, ReactJS, Angular, NodeJS ,ExpressJS ,NestJS, MongoDB , PostgreSQL| CS Student at Nahda University</h3>
 
 
 <p align="center">
