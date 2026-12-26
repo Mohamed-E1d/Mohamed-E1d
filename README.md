@@ -25,7 +25,7 @@
 
 
 - 🎓 Computer Science student at Nahda University, Beni Suef, Egypt
-- 🚀 Full-stack developer: Angular, Node.js, Express and MongoDB on the back and front, React and Next.js on the front-end
+- 🚀 Software Engineer | Full-Stack Web Developer | NextJS, ReactJS, Angular, NodeJS ,ExpressJS ,NestJS, MongoDB , PostgreSQL
 - 🏗️ I build complete web applications — database, API and interface — mostly business systems people use every day, in Arabic (RTL) and English
 - 🧪 Interested in full-stack development, software engineering and AI-powered applications
 - 🌱 Always learning, building real projects and sharpening problem solving
