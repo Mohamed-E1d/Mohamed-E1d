@@ -47,10 +47,12 @@ Storefront with product browsing, categories, cart, wishlist, and checkout.
 ## Stack
 
 - **Frontend:** TypeScript, JavaScript, Next.js, React, Angular, Tailwind CSS,
-  shadcn/ui, next-intl
-- **State & forms:** TanStack Query, Redux Toolkit, Zustand, React Hook Form, Zod
+  shadcn/ui, Material UI, next-intl, Flutter
+- **State & forms:** TanStack Query, Redux Toolkit, Zustand, React Hook Form,
+  Formik, Zod, Yup
 - **Backend:** Node.js, Express, NestJS, REST APIs, JWT, RBAC, Resend
 - **Databases:** MongoDB (Atlas, Mongoose), PostgreSQL (Neon, Prisma)
+- **Languages:** TypeScript, JavaScript, Python, C++, Dart
 - **Testing & tools:** Vitest, Playwright, MSW, Supertest, Git, GitHub, Vercel,
   Postman, Figma
 
